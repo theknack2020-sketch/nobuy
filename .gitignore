@@ -49,3 +49,6 @@ fastlane/screenshots/
 .asc/shots/upload/
 .asc/shots/_stale-v1.2.0/
 .asc/metadata-verify/
+
+# Secret patterns (TheKnack global law §2): never commit keys, certificates or env files
+api_key*
